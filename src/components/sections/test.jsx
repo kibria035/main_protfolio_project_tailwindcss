@@ -1,5 +1,6 @@
 
-import React from "react";
+import react from 'react';
+import { init } from 'ityped';
 import {
     Star,
     ChevronDown,
@@ -12,6 +13,8 @@ import {
 import hero from "../../assets/hero/hero.jpg";
 
 const Hero1 = () => {
+
+
     const stats = [
         { number: "3+", label: "Years", subLabel: "Experience" },
         { number: "50+", label: "Projects", subLabel: "Completed" },
@@ -130,7 +133,9 @@ const Hero1 = () => {
                         {stats.map((item, index) => (
                             <div
                                 key={index}
-                                style={{ animationDelay: `${0.8 + index * 0.2}s` }}
+                                style={{
+                                    animationDelay: `${0.8 + index * 0.2}s`,
+                                }}
                                 className={`stat-item hero-stat-enter ${index !== 0
                                     ? "sm:border-l sm:border-white/30 sm:pl-7"
                                     : ""
@@ -157,40 +162,81 @@ const Hero1 = () => {
                 </div>
 
                 {/* Right Profile Image */}
-                <div className="hero-image-wrapper order-1 mx-auto w-full max-w-[440px] lg:order-2 lg:ml-auto">
 
-                    <div className="hero-image-card group relative aspect-[4/5] overflow-hidden rounded-[20px] border border-green-400/20 bg-[#101914] shadow-[0_0_60px_rgba(34,197,94,0.08)]">
+                <div className="hero-image-wrapper relative z-10 order-1 mx-auto w-full max-w-[440px] lg:order-2 lg:ml-auto">
 
-                        <img
-                            src={hero}
-                            alt="React Developer working on a laptop"
-                            className="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
-                        />
+                    {/* Outer Three-Color Rotating Border */}
+                    <div className="hero-image-ring group relative aspect-[4/5] w-full rounded-[30px]">
 
-                        {/* Image Overlay */}
-                        <div className="absolute inset-0 bg-gradient-to-t from-[#020805]/70 via-transparent to-transparent" />
+                        {/* Rotating Red, Yellow, Green Border */}
+                        <div className="hero-rotating-border" />
 
-                        {/* Green Border */}
-                        <div className="pointer-events-none absolute inset-0 rounded-[20px] border border-green-400/20" />
+                        {/* Inner Image Border - 4px Gap */}
+                        <div className="hero-image-inner absolute inset-[3px] overflow-hidden rounded-[25px] bg-[#101914]">
 
-                        {/* Technology Icons */}
-                        <div className="absolute bottom-5 left-5 flex items-center gap-4 rounded-full border border-green-400/20 bg-black/70 px-5 py-3 shadow-lg backdrop-blur-xl">
+                            {/* Image with 2px Gap */}
+                            <div className="hero-image-frame absolute inset-[3px] overflow-hidden rounded-[22px]">
 
-                            {technologies.map((item, index) => {
-                                const Icon = item.icon;
+                                <img
+                                    src={hero}
+                                    alt="React Developer working on a laptop"
+                                    className="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                                />
 
-                                return (
-                                    <div
-                                        key={index}
-                                        title={item.label}
-                                        style={{ animationDelay: `${index * 0.3}s` }}
-                                        className="tech-icon"
-                                    >
-                                        <Icon className="h-5 w-5 text-green-400" />
+                                {/* Image Overlay */}
+                                <div className="absolute inset-0 bg-gradient-to-t from-[#020805]/70 via-transparent to-transparent" />
+
+
+                                {/* Inner Green Border */}
+                                <div className="pointer-events-none absolute  rounded-[22px] border inset-0 border-white" />
+                                {/* border-green-400/20 */}
+
+                                {/* Technology Icons */}
+                                <div className="absolute bottom-3 left-5 flex items-center gap-4 rounded-full border border-green-400/20 bg-black/70 px-5 py-3 shadow-lg backdrop-blur-xl">
+
+                                    {technologies.map((item, index) => {
+                                        const Icon = item.icon;
+
+                                        return (
+                                            <div
+                                                key={index}
+                                                title={item.label}
+                                                style={{
+                                                    animationDelay: `${index * 0.3}s`,
+                                                }}
+                                                className="tech-icon"
+                                            >
+                                                <Icon className="h-5 w-5 text-green-400" />
+                                            </div>
+                                        );
+                                    })}
+
+                                </div>
+
+                                {/* Animated Status Dots + Developer Badge */}
+                                <div className="absolute bottom-3 right-5 hero-stagger-2 mb-2  rounded-full flex flex-wrap items-center gap-4  bg-black/70">
+
+                                    {/* Developer.js Badge */}
+                                    <div className="developer-badge group relative inline-flex items-center gap-3 overflow-hidden rounded-full border border-green-400/20 bg-green-400/5 px-4 py-2 backdrop-blur-md transition-all duration-500 hover:border-green-400/60 hover:bg-green-400/10">
+
+                                        <span className="absolute inset-0 bg-green-400/10 opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
+
+                                        <span className="relative z-10 flex h-2.5 w-2.5">
+                                            <span className="absolute inset-0 animate-ping rounded-full bg-green-400 opacity-75" />
+                                            <span className="relative h-2.5 w-2.5 rounded-full bg-green-400 shadow-[0_0_10px_#4ade80]" />
+                                        </span>
+
+                                        <span className="relative z-10 font-mono text-xs tracking-wider text-white/60 transition-colors duration-300 group-hover:text-green-300">
+                                            developer.js
+                                        </span>
+
+                                        <span className="relative z-10 h-1.5 w-1.5 animate-pulse rounded-full bg-green-400" />
+
                                     </div>
-                                );
-                            })}
+                                </div>
 
+
+                            </div>
                         </div>
                     </div>
 
@@ -198,18 +244,16 @@ const Hero1 = () => {
                     <div className="pointer-events-none absolute -z-10 h-40 w-40 rounded-full bg-green-500/20 blur-[100px]" />
 
                 </div>
-            </div>
 
-            {/* Scroll Down */}
-            <a
-                href="#about"
-                aria-label="Scroll to About section"
-                className="scroll-indicator absolute bottom-5 left-1/2 z-20 -translate-x-1/2 text-green-400 transition-colors hover:text-green-200"
-            >
-                <ChevronDown className="h-7 w-7" />
-            </a>
-        </section>
+
+            </div >
+
+
+        </section >
     );
 };
 
 export default Hero1;
+
+
+

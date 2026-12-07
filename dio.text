@@ -19,3 +19,86 @@
             id="skills"
             className="relative overflow-hidden bg-black px-5 py-24 text-white md:px-10"
         ></section>
+<div className="hero-image-wrapper relative z-10 order-1 mx-auto w-full max-w-[440px] lg:order-2 lg:ml-auto">
+
+                    {/* Three-Color Animated Outside Border */}
+                    <div className="hero-image-ring group relative aspect-[4/5] w-full rounded-[25px]">
+
+                        {/* Rotating Border */}
+                        <div className="hero-rotating-border" />
+
+                        {/* Image Card */}
+                        <div className="hero-image-card absolute inset-[3px] overflow-hidden rounded-[22px] bg-[#101914]">
+
+                            <img
+                                src={hero}
+                                alt="React Developer working on a laptop"
+                                className="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                            />
+
+                            {/* Image Overlay */}
+                            <div className="absolute inset-0 bg-gradient-to-t from-[#020805]/70 via-transparent to-transparent" />
+
+                            {/* Inner Green Border */}
+                            <div className="pointer-events-none absolute inset-0 rounded-[22px] border border-green-400/20" />
+
+                            {/* Technology Icons */}
+                            <div className="absolute bottom-5 left-5 flex items-center gap-4 rounded-full border border-green-400/20 bg-black/70 px-5 py-3 shadow-lg backdrop-blur-xl">
+
+                                {technologies.map((item, index) => {
+                                    const Icon = item.icon;
+
+                                    return (
+                                        <div
+                                            key={index}
+                                            title={item.label}
+                                            style={{
+                                                animationDelay: `${index * 0.3}s`,
+                                            }}
+                                            className="tech-icon"
+                                        >
+                                            <Icon className="h-5 w-5 text-green-400" />
+                                        </div>
+                                    );
+                                })}
+
+                            </div>
+                        </div>
+                    </div>
+
+                    {/* Decorative Green Glow */}
+                    <div className="pointer-events-none absolute -z-10 h-40 w-40 rounded-full bg-green-500/20 blur-[100px]" />
+
+                </div>
+                 <div className="absolute  left-1/2 z-20 flex -translate-x-1/2 items-center gap-4">
+
+                {/* Scroll Up */}
+                <a
+                    href="#home"
+                    aria-label="Scroll to Home section"
+                    className="scroll-indicator text-green-400 transition-colors hover:text-green-200"
+                >
+                    <ChevronUp className="h-7 w-7" />
+                </a>
+
+                {/* Scroll Down */}
+                <a
+                    href="#about"
+                    aria-label="Scroll to About section"
+                    className="scroll-indicator text-green-400 transition-colors hover:text-green-200"
+                >
+                    <ChevronDown className="h-7 w-7" />
+                </a>
+
+            </div>
+            <div className="absolute bottom-5 left-1/2 z-20 flex -translate-x-1/2 flex-col items-center gap-1">
+
+                <a href="#home" aria-label="Scroll up">
+                    <ChevronUp className=" scroll-indicator h-7 w-7 text-green-400 transition-colors hover:text-green-200" />
+                </a>
+
+                <a href="#about" aria-label="Scroll down">
+                    <ChevronDown className=" scroll-indicator  h-7 w-7 text-green-400 transition-colors hover:text-green-200" />
+                </a>
+
+            </div>

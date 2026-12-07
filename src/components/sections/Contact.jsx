@@ -6,6 +6,7 @@ import {
     Send,
     ArrowUpRight,
     Quote,
+    ChevronUp,
 } from 'lucide-react';
 
 import {
@@ -290,6 +291,14 @@ const Contact = () => {
                     </div>
                 </div>
             </div>
+            {/* Scroll Down */}
+            {/* <a
+                href="#about"
+                aria-label="Scroll to About section"
+                className="scroll-indicator absolute bottom-5 left-1/2 z-20 -translate-x-1/2 text-green-400 transition-colors hover:text-green-200"
+            >
+                <ChevronUp className="h-7 w-7" />
+            </a> */}
         </section>
     );
 };

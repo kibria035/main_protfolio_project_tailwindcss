@@ -7,7 +7,7 @@ import {
     Navigation,
 } from "swiper/modules";
 
-import { Star, Quote, ChevronLeft, ChevronRight } from "lucide-react";
+import { Star, Quote, ChevronLeft, ChevronRight, ChevronDown, ChevronUp } from "lucide-react";
 
 import { testimonials } from "../../data/testimonials";
 
@@ -207,6 +207,7 @@ const Testimonials = () => {
 
                     </div>
                 </div>
+
             </div>
 
             {/* Pagination Styling */}
@@ -234,7 +235,9 @@ const Testimonials = () => {
                     opacity: 1;
                 }
             `}</style>
-        </section>
+
+
+        </section >
     );
 };
 

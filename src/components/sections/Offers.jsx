@@ -55,7 +55,7 @@ const Offers = () => {
 
         <section
             id="services"
-            className="hero-section relative min-h-screen overflow-hidden bg-[#030704] text-white"
+            className="hero-section relative min-h-screen overflow-hidden px-5 py-16 bg-[#030704] text-white"
         >
             {/* Animated Background */}
             <div className="hero-glow hero-glow-one" />

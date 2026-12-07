@@ -6,6 +6,8 @@ import {
     Sparkles,
     Download,
     ArrowUpRight,
+    ChevronUp,
+    ChevronDown,
 } from 'lucide-react';
 
 import {
@@ -229,6 +231,11 @@ const About = () => {
                     </div>
 
                 </div>
+
+
+
+
+
 
             </div>
 
