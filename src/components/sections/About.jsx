@@ -13,6 +13,7 @@ import {
     STATS,
     ABOUT_STATS,
 } from '../../utils/constants'
+import RadialGradientBackground from '../backgrounds/RadiaGradientBackground';
 
 
 // About Features
@@ -43,9 +44,9 @@ const About = () => {
     return (
         <section
             id="about"
-            className="relative overflow-hidden bg-black px-5 py-24 text-white md:px-10"
+            className="relative overflow-hidden bg-black px-5 py-16 text-white md:px-10"
         >
-
+            <RadialGradientBackground variant="hero" />
             {/* Background glow */}
             <div className="pointer-events-none absolute -right-40 bottom-0 h-96 w-96 rounded-full bg-primary/10 blur-3xl" />
 

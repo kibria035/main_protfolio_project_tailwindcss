@@ -111,11 +111,16 @@ const Projects = () => {
 
     return (
 
+
         <section
             id="projects"
-            className="relative py-20 bg-black overflow-hidden"
+            className="hero-section relative min-h-screen overflow-hidden bg-[#030704] text-white"
         >
-
+            {/* Animated Background */}
+            <div className="hero-glow hero-glow-one" />
+            <div className="hero-glow hero-glow-two" />
+            <div className="hero-glow hero-glow-three" />
+            <div className="hero-grid absolute inset-0" />
             {/* Background Effects */}
 
             <div className="absolute inset-0 overflow-hidden pointer-events-none">

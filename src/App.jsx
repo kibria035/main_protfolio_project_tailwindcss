@@ -12,6 +12,7 @@ import Contact from './components/sections/Contact'
 
 import Testimonials from './components/sections/Testimonials'
 import Projects from './components/sections/Projects'
+import Hero1 from './components/sections/Hero1'
 const App = () => {
   return (
     <div className='min-h-screen bg-black'>
@@ -24,6 +25,7 @@ const App = () => {
         <Experience />
         <Projects />
         <Offers />
+        <Hero1 />
         <Testimonials />
         <Contact />
       </main>

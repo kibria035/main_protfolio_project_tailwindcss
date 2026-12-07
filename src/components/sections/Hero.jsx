@@ -26,6 +26,7 @@ import { scrollToSection } from '../../hooks/useScrollSpy';
 import FadeIn from '../animations/FadeIn';
 import RadiaGradientBackground from '../backgrounds/RadiaGradientBackground';
 
+
 const Hero = () => {
 
     const textRef = useRef(null);
@@ -59,13 +60,21 @@ const Hero = () => {
     ];
 
     return (
+
         <section
             id="home"
-            className="relative min-h-screen flex items-center overflow-hidden bg-[#080808] pt-28 pb-20"
+            className="hero-section relative min-h-screen flex items-center overflow-hidden bg-[#080808] pt-28 pb-20"
         >
+            {/* Animated Background */}
+            <div className="hero-glow hero-glow-one" />
+            <div className="hero-glow hero-glow-two" />
+            <div className="hero-glow hero-glow-three" />
+            <div className="hero-grid absolute inset-0" />
 
             {/* Background */}
             <RadiaGradientBackground variant="hero" />
+
+
 
             {/* Hero Content */}
             <div className="relative z-10 w-full max-w-[1320px] mx-auto px-5">
@@ -329,8 +338,10 @@ const Hero = () => {
                                                 <img
                                                     src={hero}
                                                     alt={PERSONAL_INFO.name}
-                                                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                                                    className="h-full w-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
                                                 />
+
+
                                             </div>
 
 
@@ -463,7 +474,7 @@ const Hero = () => {
                 <ChevronDown className="w-5 h-5 animate-bounce" />
             </button>
 
-        </section>
+        </section >
     );
 };
 

@@ -63,10 +63,16 @@ const Contact = () => {
     ];
 
     return (
+
         <section
             id="contact"
-            className="relative overflow-hidden bg-black px-5 py-24 text-white md:px-10"
+            className="hero-section relative overflow-hidden bg-black px-5 py-10 text-white md:px-10"
         >
+            {/* Animated Background */}
+            <div className="hero-glow hero-glow-one" />
+            <div className="hero-glow hero-glow-two" />
+            <div className="hero-glow hero-glow-three" />
+            <div className="hero-grid absolute inset-0" />
             {/* Background glow */}
             <div className="pointer-events-none absolute left-1/2 top-1/2 h-[450px] w-[450px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary/[0.06] blur-3xl" />
 

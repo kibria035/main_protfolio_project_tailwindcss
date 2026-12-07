@@ -52,10 +52,16 @@ const offers = [
 
 const Offers = () => {
     return (
+
         <section
             id="services"
-            className="relative overflow-hidden bg-black px-5 py-24 text-white md:px-10"
+            className="hero-section relative min-h-screen overflow-hidden bg-[#030704] text-white"
         >
+            {/* Animated Background */}
+            <div className="hero-glow hero-glow-one" />
+            <div className="hero-glow hero-glow-two" />
+            <div className="hero-glow hero-glow-three" />
+            <div className="hero-grid absolute inset-0" />
             {/* Background grid */}
             <div
                 className="pointer-events-none absolute inset-0 opacity-[0.12]"

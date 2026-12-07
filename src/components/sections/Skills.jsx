@@ -23,10 +23,17 @@ const skills = [
 
 const Skills = () => {
     return (
+
+
         <section
             id="skills"
-            className="relative overflow-hidden bg-black px-5 py-24 text-white md:px-10"
+            className="hero-section relative overflow-hidden bg-black px-5 py-26 text-white md:px-10"
         >
+            {/* Animated Background */}
+            <div className="hero-glow hero-glow-one" />
+            <div className="hero-glow hero-glow-two" />
+            <div className="hero-glow hero-glow-three" />
+            <div className="hero-grid absolute inset-0" />
             {/* Background Glow */}
             <div className="pointer-events-none absolute -right-40 -top-40 h-[500px] w-[500px] rounded-full bg-primary/10 blur-3xl" />
 
